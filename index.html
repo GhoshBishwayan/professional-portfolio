@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bishwayan Ghosh, MCA | Portfolio & Expert IT Services</title>
+  <meta name="description" content="Portfolio of Bishwayan Ghosh, MCA - Full-Stack Developer & IT Specialist in Kolkata, West Bengal, India. Offering Web Development, App Development, AI Agents, and IT Instruction.">
+  <meta name="keywords" content="Bishwayan Ghosh, MCA, Full-Stack Developer, Web Development, Python, Java, AI Agents, Kolkata, IT Services">
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. NAVBAR (Sticky Top)
+       ========================================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="nav-brand">
+        Bishwayan<span class="dot">.</span>
+      </a>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#hire-me" class="nav-link">Hire Me</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ==========================================================================
+         2. SECTION 1: HOME SECTION (Hero) - Alternating BG #1: OFF-WHITE
+         ========================================================================== -->
+    <section id="home" class="section-padding">
+      <div class="container hero-grid">
+        <!-- Left Column: Picture Placeholder -->
+        <div class="hero-image-wrapper">
+          <div class="hero-portrait-frame">
+            <img src="profile.jpeg" alt="Bishwayan Ghosh, MCA" class="hero-portrait-img" onerror="this.src='profile.png';">
+            <!-- Fallback SVG Avatar -->
+            <div style="display:none; width:100%; height:100%; background: #12161f; color:#fff; flex-direction:column; align-items:center; justify-content:center; gap:1rem; padding:1.5rem; text-align:center;">
+              <i class="fa-solid fa-user-tie" style="font-size: 5rem; color: #ffffff;"></i>
+              <span style="font-weight: 700; font-size: 1.1rem;">Bishwayan Ghosh</span>
+              <span style="font-size: 0.85rem; color: #cbd5e1;">MCA Full-Stack Developer</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Information -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-circle-check"></i> Available for Hire
+          </div>
+          <h1 class="hero-title">Bishwayan Ghosh, MCA</h1>
+          <p class="hero-tagline">Offering Expert IT Services</p>
+          
+          <div class="hero-details">
+            <div class="detail-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Kolkata, West Bengal, India</span>
+            </div>
+            <div class="detail-item">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+9186217267973">+91 86217267973</a>
+            </div>
+            <div class="detail-item">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ghoshbishwayan@gmail.com" target="_blank" rel="noopener noreferrer">ghoshbishwayan@gmail.com</a>
+            </div>
+          </div>
+
+          <!-- Linkable Social Buttons (Same Color as Navbar) -->
+          <div class="hero-actions">
+            <a href="https://www.linkedin.com/in/bishwayan-ghosh-037740181/" target="_blank" rel="noopener noreferrer" class="btn-social btn-linkedin">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn Profile
+            </a>
+            <a href="https://github.com/GhoshBishwayan" target="_blank" rel="noopener noreferrer" class="btn-social btn-github">
+              <i class="fa-brands fa-github"></i> GitHub Repository
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. SECTION 2: ABOUT ME SECTION - Alternating BG #2: WHITE
+         ========================================================================== -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Dedicated IT Specialist & Aspiring Full-Stack Software Developer</p>
+
+        <!-- Profile Bio Box -->
+        <div class="about-content-box">
+          <p class="profile-paragraph">
+            Masters in Computer Application aspiring to be a full-stack developer, equipped with diverse IT skills and proficiency in multiple programming languages. Hardworking, motivated, responsible, and orderly. Eager to contribute skills to enhance business performance. Adapts quickly to new processes and excels both independently and as part of a team.
+          </p>
+        </div>
+
+        <!-- Skills Categorized Lists -->
+        <div class="skills-header">
+          <i class="fa-solid fa-laptop-code" style="color: var(--bg-dark-grey);"></i> Technical Skills & Expertise
+        </div>
+        
+        <div class="skills-categories-grid">
+          <!-- Category 1: Programming -->
+          <div class="skill-category-card">
+            <h3 class="category-title"><i class="fa-solid fa-code"></i> Programming</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Web -->
+          <div class="skill-category-card">
+            <h3 class="category-title"><i class="fa-solid fa-globe"></i> Web Development</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Databases -->
+          <div class="skill-category-card">
+            <h3 class="category-title"><i class="fa-solid fa-database"></i> Databases</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">MySQL</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Infrastructure & Cloud -->
+          <div class="skill-category-card">
+            <h3 class="category-title"><i class="fa-solid fa-cloud-network"></i> Infrastructure & Cloud</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Networking</span>
+              <span class="skill-tag">Azure Basics</span>
+              <span class="skill-tag">Microsoft Entra ID</span>
+            </div>
+          </div>
+
+          <!-- Category 5: Core IT & Tools -->
+          <div class="skill-category-card">
+            <h3 class="category-title"><i class="fa-solid fa-screwdriver-wrench"></i> Core IT & Tools</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">DSA</span>
+              <span class="skill-tag">OOP (Java)</span>
+              <span class="skill-tag">Linux Scripting</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Vim</span>
+            </div>
+          </div>
+
+          <!-- Category 6: AI & Data Science -->
+          <div class="skill-category-card">
+            <h3 class="category-title"><i class="fa-solid fa-brain"></i> AI & Data Science</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">Deep Learning</span>
+              <span class="skill-tag">Neural Networks</span>
+              <span class="skill-tag">LLM</span>
+              <span class="skill-tag">PyTorch</span>
+              <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">Pandas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Projects (Rendered as Cards) -->
+        <div class="projects-header">
+          <i class="fa-solid fa-diagram-project" style="color: var(--bg-dark-grey);"></i> Featured Projects
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 Card -->
+          <div class="square-card project-card">
+            <div>
+              <span class="project-card-tag">AI & Automation</span>
+              <h3 class="project-title">Gmail CLI system with OpenAI API</h3>
+              <p class="project-description">
+                A robust command-line interface tool built to manage, parse, and automate Gmail operations seamlessly powered by OpenAI API natural language intelligence.
+              </p>
+            </div>
+            <a href="https://github.com/GhoshBishwayan" target="_blank" rel="noopener noreferrer" class="btn-project">
+              <i class="fa-brands fa-github"></i> View Project Code
+            </a>
+          </div>
+
+          <!-- Project 2 Card -->
+          <div class="square-card project-card">
+            <div>
+              <span class="project-card-tag">Machine Learning</span>
+              <h3 class="project-title">Car Crash Perceptron</h3>
+              <p class="project-description">
+                A neural network perceptron classification model engineered to predict and analyze car collision risks based on dynamic vehicular and telemetry datasets.
+              </p>
+            </div>
+            <a href="https://github.com/GhoshBishwayan" target="_blank" rel="noopener noreferrer" class="btn-project">
+              <i class="fa-brands fa-github"></i> View Project Code
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. SECTION 3: MY SERVICES SECTION - Alternating BG #3: OFF-WHITE
+         ========================================================================== -->
+    <section id="services" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">My Services</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Tailored IT Solutions, Development, and Instructor Services</p>
+
+        <div class="services-grid">
+          <!-- Service 1 Card -->
+          <div class="square-card service-card">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 class="service-title">1. Web Development</h3>
+            <p class="service-desc">Building responsive, high-performance, and visually modern websites & web apps using modern front-end & back-end tools.</p>
+            <button class="btn-contact" onclick="openEmailDraft('Web Development')">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </button>
+          </div>
+
+          <!-- Service 2 Card -->
+          <div class="square-card service-card">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <h3 class="service-title">2. App Development</h3>
+            <p class="service-desc">Designing and developing user-centric, scalable application solutions tailored to meet business requirements.</p>
+            <button class="btn-contact" onclick="openEmailDraft('App Development')">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </button>
+          </div>
+
+          <!-- Service 3 Card -->
+          <div class="square-card service-card">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <h3 class="service-title">3. Personalized AI Agent</h3>
+            <p class="service-desc">Creating customized AI assistant workflows, LLM integrations, and intelligent automated pipeline solutions.</p>
+            <button class="btn-contact" onclick="openEmailDraft('Personalized AI Agent')">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </button>
+          </div>
+
+          <!-- Service 4 Card -->
+          <div class="square-card service-card">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <h3 class="service-title">4. Teacher/Instructor</h3>
+            <p class="service-desc">Providing structured computer science instruction, programming tutoring, and DSA coaching for students & developers.</p>
+            <button class="btn-contact" onclick="openEmailDraft('Teacher/Instructor')">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. SECTION 4: HIRE ME SECTION - Alternating BG #4: WHITE
+         ========================================================================== -->
+    <section id="hire-me" class="section-padding">
+      <div class="container">
+        <div class="hire-me-box">
+          <h2 class="hire-me-title">Hire me for Full-Time or Part-Time Opportunities</h2>
+          <p class="hire-me-text">
+            I am open to full-time and part-time roles across India and globally. I'm also willing to relocate anywhere, including international locations, if sponsorship is provided. I am committed, hardworking, and passionate about delivering high-quality IT services.
+          </p>
+
+          <div class="hire-me-highlights">
+            <div class="highlight-pill"><i class="fa-solid fa-globe"></i> Global & India Remote / On-Site</div>
+            <div class="highlight-pill"><i class="fa-solid fa-plane"></i> Willing to Relocate (Relocation / Sponsorship)</div>
+            <div class="highlight-pill"><i class="fa-solid fa-clock"></i> Full-Time / Part-Time</div>
+          </div>
+
+          <div class="hire-me-cta">
+            <!-- Opens Gmail web compose directly -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ghoshbishwayan@gmail.com&su=Job%20Opportunity%20for%20Bishwayan%20Ghosh" target="_blank" rel="noopener noreferrer" class="btn-cta-primary">
+              <i class="fa-solid fa-paper-plane"></i> Send Job Proposal
+            </a>
+            <a href="https://wa.me/918617267973?text=Hi%20Bishwayan,%20I'm%20interested%20in%20discussing%20an%20opportunity." target="_blank" rel="noopener noreferrer" class="btn-cta-whatsapp">
+              <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. SECTION 5: CONTACT ME SECTION - Alternating BG #5: OFF-WHITE & FOOTER
+         ========================================================================== -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Get in touch for inquiries, collaborations, or job opportunities</p>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact Info -->
+          <div class="contact-info-card">
+            <div class="contact-info-header">
+              <h3>Let's Connect</h3>
+              <p>Feel free to reach out via direct phone, WhatsApp message, or email.</p>
+            </div>
+
+            <div class="contact-methods">
+              <div class="method-item">
+                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="method-details">
+                  <label>Email Address</label>
+                  <!-- Direct Gmail link -->
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ghoshbishwayan@gmail.com" target="_blank" rel="noopener noreferrer">ghoshbishwayan@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="method-item">
+                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="method-details">
+                  <label>Phone Number</label>
+                  <a href="tel:+9186217267973">86217267973</a>
+                </div>
+              </div>
+
+              <div class="method-item">
+                <div class="method-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div class="method-details">
+                  <label>WhatsApp</label>
+                  <a href="https://wa.me/918617267973" target="_blank" rel="noopener noreferrer">8617267973</a>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #cbd5e1;">
+              <small style="color: var(--text-light); font-weight: 500;">Location: Kolkata, West Bengal, India</small>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Form sending directly to ghoshbishwayan@gmail.com inbox -->
+          <div class="contact-form-container">
+            <form id="portfolio-contact-form" action="https://formsubmit.co/ghoshbishwayan@gmail.com" method="POST" onsubmit="handleFormSubmit(event)">
+              <!-- FormSubmit configuration -->
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_subject" value="New Portfolio Contact Message for Bishwayan Ghosh">
+              <input type="hidden" name="_template" value="table">
+
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-control" placeholder="Service inquiry or Job Opportunity" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" class="btn-submit">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+            <div id="form-response-msg" style="display:none; margin-top: 1rem; padding: 0.8rem; background-color: #f1f5f9; border-left: 4px solid #12161f; font-size: 0.9rem; font-weight: 600;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Dark Grey matching navbar) -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">Bishwayan Ghosh, MCA</div>
+      
+      <!-- Footer Linkable Text & Icons (light off-white) for GitHub, LinkedIn, Email -->
+      <div class="footer-links">
+        <a href="https://github.com/GhoshBishwayan" target="_blank" rel="noopener noreferrer" class="footer-link-item">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/bishwayan-ghosh-037740181/" target="_blank" rel="noopener noreferrer" class="footer-link-item">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <!-- Footer Email opens Gmail compose directly -->
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ghoshbishwayan@gmail.com" target="_blank" rel="noopener noreferrer" class="footer-link-item">
+          <i class="fa-solid fa-envelope"></i> Email
+        </a>
+      </div>
+
+      <div class="footer-copyright">
+        &copy; <span id="year"></span> Bishwayan Ghosh. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
